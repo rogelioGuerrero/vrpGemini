@@ -1,0 +1,7 @@
+{
+  "name": "OR-Tools VRP Solver AI",
+  "description": "A visual solver for the Vehicle Routing Problem (VRP) using Google Gemini to simulate OR-Tools constraints optimization. Configure fleet, demands, and time windows visually.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
